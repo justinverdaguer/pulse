@@ -132,15 +132,15 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
 
-  --background: 220 13% 7%;
+  --background: 220 71% 4%;
 
-  --foreground: 0 0% 95%;
+  --foreground: 330 81% 70%;
 
-  --border: 220 13% 15%;
+  --border: 220 71% 10%;
 
-  --card: 220 13% 9%;
+  --card: 220 71% 4%;
 
-  --card-foreground: 0 0% 95%;
+  --card-foreground: 330 81% 70%;
 
   --card-border: 330 81% 70%;
 
@@ -174,9 +174,9 @@
 
   --secondary-foreground: 220 13% 7%;
 
-  --muted: 220 13% 12%;
+  --muted: 220 71% 6%;
 
-  --muted-foreground: 0 0% 50%;
+  --muted-foreground: 330 81% 60%;
 
   --accent: 330 81% 15%;
 
