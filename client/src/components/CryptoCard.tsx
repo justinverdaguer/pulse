@@ -63,7 +63,7 @@ export default function CryptoCard({
     >
       <div className="flex items-start justify-between mb-4">
         <div className="flex items-center gap-3">
-          <img src={image} alt={name} className="w-10 h-10 rounded-full" />
+          <img src={image} alt={name} className="w-10 h-10" />
           <div>
             <h3 className="font-semibold text-base">{name}</h3>
             <p className="text-xs font-medium text-muted-foreground tracking-widest uppercase">

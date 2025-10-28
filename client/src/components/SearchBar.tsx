@@ -27,7 +27,7 @@ export default function SearchBar({
             placeholder="Search cryptocurrencies..."
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
-            className="pl-12 h-12 text-base border-2 border-border focus-visible:border-primary"
+            className="pl-12 h-12 text-base border-2 border-border focus-visible:border-primary rounded-none"
             data-testid="input-search"
           />
         </div>
