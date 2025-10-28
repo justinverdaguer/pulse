@@ -9,7 +9,7 @@ interface SearchBarProps {
   onFilterChange: (filter: string) => void;
 }
 
-const filters = ["All", "Favorites", "Top Gainers", "Top Losers"];
+const filters = ["all", "favorites", "top gainers", "top losers"];
 
 export default function SearchBar({
   searchQuery,
@@ -24,10 +24,10 @@ export default function SearchBar({
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
           <Input
             type="search"
-            placeholder="Search cryptocurrencies..."
+            placeholder="search cryptocurrencies..."
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
-            className="pl-12 h-12 text-base border-2 border-border focus-visible:border-primary rounded-none"
+            className="pl-12 h-12 text-base border-2 border-border focus-visible:border-primary rounded-none lowercase"
             data-testid="input-search"
           />
         </div>

@@ -13,8 +13,8 @@ export default function Header() {
             <TrendingUp className="w-6 h-6 text-primary-foreground" />
           </div>
           <div>
-            <h1 className="text-xl font-bold tracking-tight">CryptoTrack</h1>
-            <p className="text-xs text-muted-foreground tracking-wide uppercase">Real-Time Prices</p>
+            <h1 className="text-xl font-bold tracking-tight lowercase">cryptotrack</h1>
+            <p className="text-xs text-muted-foreground tracking-wide lowercase">real-time prices</p>
           </div>
         </div>
 

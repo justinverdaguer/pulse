@@ -58,15 +58,15 @@ export default function CryptoCard({
 
   return (
     <Card
-      className="p-6 h-56 flex flex-col border-2 border-card-border hover-elevate active-elevate-2 cursor-pointer transition-all"
+      className="p-6 h-56 flex flex-col border-2 border-card-border hover-elevate active-elevate-2 cursor-pointer transition-all rounded-none"
       data-testid={`card-crypto-${id}`}
     >
       <div className="flex items-start justify-between mb-4">
         <div className="flex items-center gap-3">
           <img src={image} alt={name} className="w-10 h-10" />
           <div>
-            <h3 className="font-semibold text-base">{name}</h3>
-            <p className="text-xs font-medium text-muted-foreground tracking-widest uppercase">
+            <h3 className="font-semibold text-base lowercase">{name}</h3>
+            <p className="text-xs font-medium text-muted-foreground tracking-widest">
               {symbol}
             </p>
           </div>
@@ -103,22 +103,22 @@ export default function CryptoCard({
             )}
             {Math.abs(change24h).toFixed(2)}%
           </div>
-          <span className="text-xs text-muted-foreground uppercase tracking-wide">
-            24H
+          <span className="text-xs text-muted-foreground tracking-wide lowercase">
+            24h
           </span>
         </div>
       </div>
 
       <div className="pt-4 border-t border-border grid grid-cols-2 gap-4 text-xs">
         <div>
-          <div className="text-muted-foreground uppercase tracking-wide mb-1">
-            Market Cap
+          <div className="text-muted-foreground tracking-wide mb-1 lowercase">
+            market cap
           </div>
           <div className="font-semibold tabular-nums">{formatLargeNumber(marketCap)}</div>
         </div>
         <div>
-          <div className="text-muted-foreground uppercase tracking-wide mb-1">
-            Volume 24H
+          <div className="text-muted-foreground tracking-wide mb-1 lowercase">
+            volume 24h
           </div>
           <div className="font-semibold tabular-nums">{formatLargeNumber(volume24h)}</div>
         </div>

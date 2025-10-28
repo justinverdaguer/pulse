@@ -87,7 +87,7 @@ const mockCryptos = [
 
 export default function CryptoGrid() {
   const [searchQuery, setSearchQuery] = useState("");
-  const [selectedFilter, setSelectedFilter] = useState("All");
+  const [selectedFilter, setSelectedFilter] = useState("all");
   const [favorites, setFavorites] = useState<Set<string>>(new Set());
 
   const handleToggleFavorite = (id: string) => {
@@ -113,12 +113,12 @@ export default function CryptoGrid() {
       );
     }
 
-    if (selectedFilter === "Favorites") {
+    if (selectedFilter === "favorites") {
       filtered = filtered.filter((crypto) => favorites.has(crypto.id));
-    } else if (selectedFilter === "Top Gainers") {
+    } else if (selectedFilter === "top gainers") {
       filtered = filtered.filter((crypto) => crypto.change24h > 0);
       filtered.sort((a, b) => b.change24h - a.change24h);
-    } else if (selectedFilter === "Top Losers") {
+    } else if (selectedFilter === "top losers") {
       filtered = filtered.filter((crypto) => crypto.change24h < 0);
       filtered.sort((a, b) => a.change24h - b.change24h);
     }
@@ -138,9 +138,9 @@ export default function CryptoGrid() {
       <main className="max-w-7xl mx-auto px-6 py-8">
         {filteredCryptos.length === 0 ? (
           <div className="text-center py-16">
-            <p className="text-xl text-muted-foreground">No cryptocurrencies found</p>
-            <p className="text-sm text-muted-foreground mt-2">
-              Try adjusting your search or filters
+            <p className="text-xl text-muted-foreground lowercase">no cryptocurrencies found</p>
+            <p className="text-sm text-muted-foreground mt-2 lowercase">
+              try adjusting your search or filters
             </p>
           </div>
         ) : (
