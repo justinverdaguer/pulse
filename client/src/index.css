@@ -144,15 +144,15 @@
 
   --card-border: 330 81% 70%;
 
-  --sidebar: 220 13% 9%;
+  --sidebar: 220 71% 4%;
 
-  --sidebar-foreground: 0 0% 95%;
+  --sidebar-foreground: 330 81% 70%;
 
-  --sidebar-border: 220 13% 15%;
+  --sidebar-border: 220 71% 10%;
 
   --sidebar-primary: 330 81% 70%;
 
-  --sidebar-primary-foreground: 220 13% 7%;
+  --sidebar-primary-foreground: 220 71% 4%;
 
   --sidebar-accent: 330 81% 15%;
 
@@ -160,19 +160,19 @@
 
   --sidebar-ring: 330 81% 70%;
 
-  --popover: 220 13% 9%;
+  --popover: 220 71% 4%;
 
-  --popover-foreground: 0 0% 95%;
+  --popover-foreground: 330 81% 70%;
 
-  --popover-border: 220 13% 15%;
+  --popover-border: 220 71% 10%;
 
   --primary: 330 81% 70%;
 
   --primary-foreground: 220 13% 7%;
 
-  --secondary: 0 0% 95%;
+  --secondary: 330 81% 70%;
 
-  --secondary-foreground: 220 13% 7%;
+  --secondary-foreground: 220 71% 4%;
 
   --muted: 220 71% 6%;
 
